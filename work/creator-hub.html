@@ -42,8 +42,8 @@
       "image": "https://rubyonrails.tech/work/img/creator-hub/thumb.jpg",
       "url": "https://rubyonrails.tech/work/creator-hub.html",
       "inLanguage": "en-US",
-      "author": { "@id": "https://rubyonrails.tech/#person" },
-      "publisher": { "@id": "https://rubyonrails.tech/#person" },
+      "author": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/" },
+      "publisher": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/", "image": "https://rubyonrails.tech/og-image.png" },
       "mainEntityOfPage": "https://rubyonrails.tech/work/creator-hub.html",
       "datePublished": "2026-08-17T00:00:00+05:30",
       "dateModified": "2026-08-18T00:00:00+05:30",
@@ -147,19 +147,19 @@
     <p class="sec-label">Engineering highlights</p>
     <h2>What was actually hard here</h2>
     <div class="highlight">
-      <h4>One dead platform shouldn't fail the whole response</h4>
+      <h3>One dead platform shouldn't fail the whole response</h3>
       <p>Each platform's stats fetch is rescued independently and reported as a per-item <code class="k">error</code> field rather than the whole request 500ing because one of six platforms is unreachable — visible above with Instagram's expired token.</p>
     </div>
     <div class="highlight">
-      <h4>A syntax bug that had been a hard 500 for a while</h4>
+      <h3>A syntax bug that had been a hard 500 for a while</h3>
       <p><code class="k">cp.stats_synced_at&.&gt; 30.minutes.ago</code> looks like it should work, but Ruby can't parse an operator method call through <code class="k">&.</code> without explicit parentheses. Found while exercising this project for this portfolio — the analytics endpoint was a guaranteed 500 for every request. Fixed to a plain <code class="k">&&</code> check.</p>
     </div>
     <div class="highlight">
-      <h4>Auto Pilot has to plan a week without publishing it</h4>
+      <h3>Auto Pilot has to plan a week without publishing it</h3>
       <p>Generating a full week of posts across platforms and letting the user review/edit/reject each one before anything goes live means the AI-generated plan has to exist as real, editable records from the moment it's generated — not a preview string — so approval is just a status flip, not a second generation pass.</p>
     </div>
     <div class="highlight">
-      <h4>JWT auth returned via header, not body</h4>
+      <h3>JWT auth returned via header, not body</h3>
       <p>Sign-in returns the JWT in the <code class="k">Authorization</code> response header (devise-jwt's default), not the JSON body — every client integration has to know to read it from there.</p>
     </div>
   </div>

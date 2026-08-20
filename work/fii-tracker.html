@@ -42,8 +42,8 @@
       "image": "https://rubyonrails.tech/work/img/fii-tracker/thumb.jpg",
       "url": "https://rubyonrails.tech/work/fii-tracker.html",
       "inLanguage": "en-US",
-      "author": { "@id": "https://rubyonrails.tech/#person" },
-      "publisher": { "@id": "https://rubyonrails.tech/#person" },
+      "author": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/" },
+      "publisher": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/", "image": "https://rubyonrails.tech/og-image.png" },
       "mainEntityOfPage": "https://rubyonrails.tech/work/fii-tracker.html",
       "datePublished": "2026-08-17T00:00:00+05:30",
       "dateModified": "2026-08-18T00:00:00+05:30",
@@ -127,11 +127,11 @@
     <p class="sec-label">Engineering highlights</p>
     <h2>What was actually hard here</h2>
     <div class="highlight">
-      <h4>A stale-date join that silently zeroed every score</h4>
+      <h3>A stale-date join that silently zeroed every score</h3>
       <p>The dashboard's ranking query joined scores on <code class="k">score_date = Date.today</code> — correct in production, but seeded/backfilled data (dated whenever it was created) fails that join silently, and <code class="k">COALESCE</code> quietly falls back to 0. No error, just a dashboard that looks broken. The fix was running the actual scoring job against the real historical data, exactly what production does daily.</p>
     </div>
     <div class="highlight">
-      <h4>Scheduled jobs, isolated by queue</h4>
+      <h3>Scheduled jobs, isolated by queue</h3>
       <p>Daily price sync, weekly shareholding/financials sync, and daily scoring each run on their own schedule — sequenced so scoring always runs after the data it depends on has synced.</p>
     </div>
   </div>

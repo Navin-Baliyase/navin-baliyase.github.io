@@ -63,6 +63,19 @@ He works with:
 
 ---
 
+## Projects
+
+Real side projects with full case-study write-ups, source screenshots, and engineering notes — see https://rubyonrails.tech/#projects for the live index:
+
+- https://rubyonrails.tech/work/curovia.html — Curovia: multi-tenant clinic management SaaS (appointments, billing, an AI chat assistant, WhatsApp booking). Rails 8.1, pgvector, Hotwire. Live.
+- https://rubyonrails.tech/work/db-chat.html — DB Chat: talk to any PostgreSQL database in plain English via RAG-based schema retrieval and read-only SQL generation. Rails 8.1, Groq, Ollama.
+- https://rubyonrails.tech/work/railshunt.html — RailShunt: job-matching platform scoring scraped postings against a resume across five weighted dimensions. Rails 7.2, OpenAI, Sidekiq.
+- https://rubyonrails.tech/work/fii-tracker.html — FII Accumulation Tracker: a scheduled scrape-score-rank pipeline tracking institutional-investor accumulation in Indian equities. Rails 7.2, Sidekiq, Pundit.
+- https://rubyonrails.tech/work/creator-hub.html — Creator Hub: AI-powered social media management — content studio, Auto Pilot week planning, unified API across six platforms. Rails 7.1, Sidekiq, JWT.
+- https://rubyonrails.tech/work/interactive-virtual-background.html — Interactive Virtual Background: real-time webcam background replacement exposed as a virtual camera device. Early-stage POC + system design doc. Electron, React, Three.js.
+
+---
+
 ## Services Offered
 
 ### 1. Freelance Ruby on Rails Development

@@ -42,8 +42,8 @@
       "image": "https://rubyonrails.tech/work/img/curovia/thumb.jpg",
       "url": "https://rubyonrails.tech/work/curovia.html",
       "inLanguage": "en-US",
-      "author": { "@id": "https://rubyonrails.tech/#person" },
-      "publisher": { "@id": "https://rubyonrails.tech/#person" },
+      "author": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/" },
+      "publisher": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/", "image": "https://rubyonrails.tech/og-image.png" },
       "mainEntityOfPage": "https://rubyonrails.tech/work/curovia.html",
       "datePublished": "2026-08-17T00:00:00+05:30",
       "dateModified": "2026-08-18T00:00:00+05:30",
@@ -149,15 +149,15 @@
     <p class="sec-label">Engineering highlights</p>
     <h2>What was actually hard here</h2>
     <div class="highlight">
-      <h4>The user-role vs. membership-role bug — swept in one pass</h4>
+      <h3>The user-role vs. membership-role bug — swept in one pass</h3>
       <p>A doctor who owns their own clinic has <code class="k">User.role = doctor</code> but <code class="k">org_admin</code> at the membership level. Any query filtering "who is a doctor" by membership role instead of user role silently excludes them — found in one place, then found copy-pasted into 14 more. Fixed at the model layer so every caller benefits automatically.</p>
     </div>
     <div class="highlight">
-      <h4>Deferred foreign keys hide cascade bugs from the test suite</h4>
+      <h3>Deferred foreign keys hide cascade bugs from the test suite</h3>
       <p>PostgreSQL FK constraints are deferrable, so a missing <code class="k">dependent:</code> option can pass the full test suite cleanly — the violation only fires at COMMIT, which a test's wrapping transaction never reaches. Found in production when an org with real bills couldn't be deleted.</p>
     </div>
     <div class="highlight">
-      <h4>Super admins can view any org, but had zero real search access</h4>
+      <h3>Super admins can view any org, but had zero real search access</h3>
       <p>Patient/doctor search was scoped to the searching staff member's own org memberships — always empty for a super admin, by design. Fixed with a special case for super admins, not a loosened permission model for everyone else.</p>
     </div>
   </div>

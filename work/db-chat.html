@@ -42,8 +42,8 @@
       "image": "https://rubyonrails.tech/work/img/db-chat/thumb.jpg",
       "url": "https://rubyonrails.tech/work/db-chat.html",
       "inLanguage": "en-US",
-      "author": { "@id": "https://rubyonrails.tech/#person" },
-      "publisher": { "@id": "https://rubyonrails.tech/#person" },
+      "author": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/" },
+      "publisher": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/", "image": "https://rubyonrails.tech/og-image.png" },
       "mainEntityOfPage": "https://rubyonrails.tech/work/db-chat.html",
       "datePublished": "2026-08-17T00:00:00+05:30",
       "dateModified": "2026-08-18T00:00:00+05:30",
@@ -128,11 +128,11 @@
     <p class="sec-label">Engineering highlights</p>
     <h2>What was actually hard here</h2>
     <div class="highlight">
-      <h4>Read-only safety isn't just a prompt instruction</h4>
+      <h3>Read-only safety isn't just a prompt instruction</h3>
       <p>The LLM is told to only produce SELECT statements, but that's a suggestion, not a guarantee. A regex layer blocks INSERT/UPDATE/DELETE/DROP/CREATE/ALTER/TRUNCATE before anything reaches the target database, independent of what the model returned — and target-database queries run over a raw connection entirely separate from the app's own data.</p>
     </div>
     <div class="highlight">
-      <h4>Degrading gracefully without an index</h4>
+      <h3>Degrading gracefully without an index</h3>
       <p>Without RAG indexing, the app falls back to the full schema in the prompt — fine on a handful of tables, worse as the schema grows. The fallback is deliberate: a new database is usable immediately, and indexing is an accuracy upgrade you reach for once questions start missing.</p>
     </div>
   </div>

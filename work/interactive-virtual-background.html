@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Interactive Virtual Background — Navin Kumar</title>
-<meta name="description" content="A from-scratch system design and early POC for a cross-platform virtual camera app — real-time segmentation and compositing, built with Electron, React, and Three.js.">
+<meta name="description" content="A from-scratch system design and early POC for a cross-platform virtual camera app — real-time segmentation and compositing with Electron, React, and Three.js.">
 <link rel="canonical" href="https://rubyonrails.tech/work/interactive-virtual-background.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
@@ -42,8 +42,8 @@
       "image": "https://rubyonrails.tech/work/img/background/architecture.png",
       "url": "https://rubyonrails.tech/work/interactive-virtual-background.html",
       "inLanguage": "en-US",
-      "author": { "@id": "https://rubyonrails.tech/#person" },
-      "publisher": { "@id": "https://rubyonrails.tech/#person" },
+      "author": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/" },
+      "publisher": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/", "image": "https://rubyonrails.tech/og-image.png" },
       "mainEntityOfPage": "https://rubyonrails.tech/work/interactive-virtual-background.html",
       "datePublished": "2026-08-17T00:00:00+05:30",
       "dateModified": "2026-08-18T00:00:00+05:30",
@@ -125,15 +125,15 @@
     <p class="sec-label">Design decisions</p>
     <h2>Tradeoffs, made explicit</h2>
     <div class="highlight">
-      <h4>Electron over Tauri</h4>
+      <h3>Electron over Tauri</h3>
       <p>macOS's WKWebView has historically had rougher WebGL/OffscreenCanvas/WASM-SIMD parity than Chromium — an unacceptable risk for a 30 FPS ML+GPU pipeline.</p>
     </div>
     <div class="highlight">
-      <h4>MediaPipe over a custom ONNX model</h4>
+      <h3>MediaPipe over a custom ONNX model</h3>
       <p>MediaPipe hits the FPS target on mid-range hardware today, with the segmentation backend abstracted behind an interface so a higher-quality model can slot in later without a rewrite.</p>
     </div>
     <div class="highlight">
-      <h4>An adaptive quality controller, not a scheduler</h4>
+      <h3>An adaptive quality controller, not a scheduler</h3>
       <p>A hysteresis state machine watches actual frame time and steps a quality ladder up or down — it only ever swaps cheap parameters, never re-initializes the segmentation model.</p>
     </div>
   </div>

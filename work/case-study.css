@@ -62,7 +62,7 @@ table.stack td:first-child { font-family: var(--mono); font-size: 10.5px; color:
 table.stack tr:last-child td { border-bottom: none; }
 
 .highlight { border-left: 2px solid var(--amber); background: var(--cream); border-radius: 0 4px 4px 0; padding: 16px 20px; margin-bottom: 14px; }
-.highlight h4 { font-family: var(--sans); font-size: 14.5px; font-weight: 700; margin: 0 0 6px; }
+.highlight h3 { font-family: var(--sans); font-size: 14.5px; font-weight: 700; margin: 0 0 6px; }
 .highlight p { font-family: var(--sans); font-size: 13px; color: var(--mid); line-height: 1.65; margin: 0; }
 
 pre.code { background: var(--ink); color: #d9d2c4; border-radius: 4px; padding: 18px 20px; overflow-x: auto; font-family: var(--mono); font-size: 12px; line-height: 1.6; }

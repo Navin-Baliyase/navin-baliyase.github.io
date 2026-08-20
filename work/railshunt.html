@@ -42,8 +42,8 @@
       "image": "https://rubyonrails.tech/work/img/railshunt/thumb.jpg",
       "url": "https://rubyonrails.tech/work/railshunt.html",
       "inLanguage": "en-US",
-      "author": { "@id": "https://rubyonrails.tech/#person" },
-      "publisher": { "@id": "https://rubyonrails.tech/#person" },
+      "author": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/" },
+      "publisher": { "@type": "Person", "@id": "https://rubyonrails.tech/#person", "name": "Navin Kumar", "url": "https://rubyonrails.tech/", "image": "https://rubyonrails.tech/og-image.png" },
       "mainEntityOfPage": "https://rubyonrails.tech/work/railshunt.html",
       "datePublished": "2026-08-17T00:00:00+05:30",
       "dateModified": "2026-08-18T00:00:00+05:30",
@@ -128,15 +128,15 @@
     <p class="sec-label">Engineering highlights</p>
     <h2>What was actually hard here</h2>
     <div class="highlight">
-      <h4>Upsert, not create, for match scores</h4>
+      <h3>Upsert, not create, for match scores</h3>
       <p>Every resume update re-scores against every job — without an upsert on <code class="k">[user_id, job_posting_id]</code>, that's an unbounded pile of stale duplicate rows instead of one row per pair that stays current.</p>
     </div>
     <div class="highlight">
-      <h4>Pluggable scrapers, resolved by string</h4>
+      <h3>Pluggable scrapers, resolved by string</h3>
       <p>Each job source stores its scraper class as a string constant, resolved at runtime. Adding a new job board is a new scraper class plus a new row — no changes to the fan-out job itself.</p>
     </div>
     <div class="highlight">
-      <h4>Separate queues for separate failure domains</h4>
+      <h3>Separate queues for separate failure domains</h3>
       <p>Scraping, embeddings, and scoring run on distinct Sidekiq queues with independent concurrency limits — a slow scraper can't starve the scoring pipeline of workers.</p>
     </div>
   </div>
