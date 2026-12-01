@@ -1,0 +1,269 @@
+# Lead Application Engineer (Ruby on Rails & AI/LLM Systems) | Open to Full-Time Roles | Navin Kumar
+
+> **Lead Application Engineer, open to full-time roles** — 10+ years building scalable SaaS platforms, Ruby on Rails APIs, microservices, and distributed backend systems, now also integrating LLMs, RAG, and AI-agent workflows. Rails 5, 6 & 7. Open to remote, hybrid, or onsite roles, anywhere in India.
+
+**Website:** https://rubyonrails.tech
+**Email:** navinkumar2508@gmail.com
+**Phone / WhatsApp:** +91 97386 77711
+**LinkedIn:** https://linkedin.com/in/dynamicnavin
+**GitHub:** https://github.com/Navin-Baliyase
+**Related site:** https://rubyonrails.info (same person — full portfolio, blog, and project case studies)
+**Location:** Pune, Maharashtra, India — open to relocation
+**Availability:** Open to full-time roles — remote, hybrid, or onsite, anywhere in India. Also selectively available for freelance / contract Ruby on Rails engagements (part-time or project-based).
+
+---
+
+## Open to Full-Time Roles
+
+Looking for a **Lead Application Engineer**, a **senior Ruby on Rails developer**, an **engineering lead**, an **LLM/RAG/AI agent engineer**, or a **remote/hybrid/onsite Ruby developer** in India? Navin Kumar is open to full-time roles.
+
+He's a fit for:
+- **Startups** building their first Rails SaaS product
+- **Scale-ups** migrating a monolith to microservices
+- **Enterprises** needing a senior Rails engineer or engineering manager
+- **Product teams** needing a dedicated, full-time Ruby on Rails developer
+- **Teams building AI features** needing LLM/RAG/AI-agent integration into an existing backend
+
+**Contact:** navinkumar2508@gmail.com | +91 97386 77711
+
+---
+
+## Ruby on Rails Expertise
+
+**Rails versions:** Rails 5, Rails 6, Rails 7 (including Hotwire, Turbo, Stimulus)
+
+**Backend gems & tools:**
+- Sidekiq (background job processing)
+- Devise (authentication)
+- Pundit / CanCanCan (authorisation / RBAC)
+- RSpec / FactoryBot (testing)
+- ActiveRecord, ActiveJob, ActionCable
+- Grape (API framework)
+- Capistrano (deployment)
+
+**APIs & integrations:**
+- RESTful API design and development
+- GraphQL APIs
+- Stripe / payment gateway integration
+- OAuth2 / JWT / SSO integration
+- Third-party API integrations (Salesforce, HubSpot, Slack, etc.)
+
+**Databases:**
+- PostgreSQL (primary), MySQL
+- Redis (caching, queues, sessions)
+- MongoDB
+- Elasticsearch (full-text search)
+- Database query optimisation, indexing, N+1 elimination
+
+**AI / LLM Engineering:**
+- Large Language Model (LLM) integration into backend systems
+- Retrieval-Augmented Generation (RAG) pipelines
+- AI-agent workflows connected to application data and APIs
+- Prompt engineering, LLM APIs
+
+**Cloud & DevOps:**
+- AWS: EC2, RDS, S3, Lambda, CloudFormation, Glue, SQS, ElastiCache
+- Azure: VMs, App Service, CosmosDB
+- Docker, Docker Compose
+- GitHub Actions, Jenkins, CircleCI
+- Terraform, infrastructure as code
+
+---
+
+## Projects
+
+Real side projects with full case-study write-ups, source screenshots, and engineering notes — see https://rubyonrails.tech/#projects for the live index:
+
+- https://rubyonrails.tech/work/curovia.html — Curovia: multi-tenant clinic management SaaS (appointments, billing, an AI chat assistant, WhatsApp booking). Rails 8.1, pgvector, Hotwire. Live.
+- https://rubyonrails.tech/work/db-chat.html — DB Chat: talk to any PostgreSQL database in plain English via RAG-based schema retrieval and read-only SQL generation. Rails 8.1, Groq, Ollama.
+- https://rubyonrails.tech/work/railshunt.html — RailShunt: job-matching platform scoring scraped postings against a resume across five weighted dimensions. Rails 7.2, OpenAI, Sidekiq.
+- https://rubyonrails.tech/work/fii-tracker.html — FII Accumulation Tracker: a scheduled scrape-score-rank pipeline tracking institutional-investor accumulation in Indian equities. Rails 7.2, Sidekiq, Pundit.
+- https://rubyonrails.tech/work/creator-hub.html — Creator Hub: AI-powered social media management — content studio, Auto Pilot week planning, unified API across six platforms. Rails 7.1, Sidekiq, JWT.
+- https://rubyonrails.tech/work/interactive-virtual-background.html — Interactive Virtual Background: real-time webcam background replacement exposed as a virtual camera device. Early-stage POC + system design doc. Electron, React, Three.js.
+
+---
+
+## What I Bring to a Full-Time Team
+
+### 1. Ruby on Rails Development
+Full-stack and backend Rails development — REST APIs, background jobs, database design, performance tuning, and feature delivery.
+
+### 2. Ruby on Rails API Development
+Design and build scalable REST or GraphQL APIs in Rails — versioning, authentication, rate limiting, serialisation, and documentation.
+
+### 3. Microservices Architecture & Migration
+Monolith-to-microservices migration strategy and execution. Service decomposition, inter-service communication (REST, gRPC, events), and data consistency patterns.
+
+### 4. SaaS Platform Development
+End-to-end SaaS development in Rails: multi-tenancy (Apartment/ActsAsTenant), subscription billing (Stripe), role-based access control, onboarding flows, and third-party integrations.
+
+### 5. Rails Performance Optimisation
+Profiling slow Rails apps — N+1 query elimination, database indexing, Redis caching, Sidekiq tuning, and load testing. Typical result: 20–40% response time reduction.
+
+### 6. Legacy Rails Upgrade
+Upgrading legacy Rails apps from Rails 4/5 to Rails 6/7. Dependency upgrades, deprecation fixes, test suite repair, and deployment.
+
+### 7. Cloud Infrastructure (AWS / Azure)
+Cloud architecture, infrastructure-as-code with AWS CloudFormation, CI/CD pipeline setup, container orchestration, and deployment automation for Rails apps.
+
+### 8. Engineering Leadership
+Tech Lead or Engineering Manager experience. Sprint planning, architecture decisions, code reviews, mentorship, and cross-team alignment. Has led teams of 5+ engineers.
+
+### 9. Rails Code Review & Architecture Audits
+Deep audits of Rails codebases — security vulnerabilities, performance bottlenecks, test coverage gaps, and architectural weaknesses.
+
+### 10. AI / LLM Integration
+Integrating LLMs, RAG pipelines, and AI-agent workflows into production Rails applications — connecting application data and APIs to deterministic, AI-powered backend services.
+
+---
+
+## Why Hire This Engineer
+
+- **10+ years** of professional Ruby on Rails experience (Rails 5, 6, 7)
+- Led engineering teams serving **10,000+ enterprise users** at CloudBolt Software
+- Hands-on experience integrating **LLMs, RAG, and AI agents** into production backend systems
+- Delivered **~30% performance improvements** through caching and DB query optimisation
+- Maintained **99.9%+ uptime** on production SaaS systems
+- Proven track record at a funded enterprise SaaS company
+- Open to **remote, hybrid, or onsite roles**, anywhere in India
+- Strong communication — works well with technical and non-technical stakeholders
+- Clean, tested, documented code (RSpec, CI/CD, Git flow)
+
+---
+
+## About
+
+Lead Application Engineer Navin Kumar is based in Pune, Maharashtra, India. He has 10+ years of experience building scalable SaaS platforms, Ruby on Rails APIs, microservices, and cloud-native systems using AWS and Azure — and now also integrates LLMs, RAG, and AI-agent workflows into production systems.
+
+He is currently a Lead Software Engineer at CloudBolt Software (enterprise cloud management SaaS) and is **open to full-time engineering or engineering-leadership roles** — remote, hybrid, or onsite, anywhere in India.
+
+---
+
+## Professional Experience
+
+### Lead Software Engineer — CloudBolt Software (June 2022 – Present)
+CloudBolt is an enterprise cloud management SaaS platform (Ruby on Rails backend).
+- Led a team of 5+ engineers delivering features to 10,000+ enterprise users
+- Spearheaded monolith-to-microservices migration
+- Integrated LLM, RAG, and AI-agent workflows with application data, APIs, and deterministic backend services
+- Improved CI/CD deployment cadence from bi-weekly to weekly
+- Reduced API response time by ~30% via Redis caching and DB tuning
+- Maintained 99.9%+ system uptime
+
+### Senior Software Engineer — CloudBolt Software (October 2020 – June 2022)
+- Designed scalable REST APIs and backend services in Rails
+- Automated infrastructure provisioning with AWS CloudFormation
+- Mentored junior Rails developers
+
+### Senior Software Development Engineer — MyUpchar.com (September 2019 – October 2020)
+- Built Rails backend for e-commerce and warehouse automation
+- 40% efficiency improvement via backend workflow automation
+
+### Software Engineer, Ruby on Rails — Pyramid IT Consulting Pvt Ltd (March 2019 – August 2019)
+- Upgraded a legacy Rails app to a current supported release for an insurance and healthcare client
+- Modernised background job processing with Sidekiq as part of the migration
+
+### Software Engineer — Kreatio Software Pvt Ltd (August 2016 – March 2019)
+- Built Ruby on Rails applications and RESTful services
+- AWS/Azure deployments and performance optimisation
+
+---
+
+## Frequently Asked Questions
+
+**Q: Are you open to full-time Ruby on Rails roles?**
+A: Yes. Open to full-time Rails engineering or engineering-leadership roles — remote, hybrid, or onsite, anywhere in India.
+
+**Q: What Rails versions do you work with?**
+A: Rails 5, 6, and 7 — including Hotwire, Turbo, and Stimulus for modern Rails frontends.
+
+**Q: Would you join a startup?**
+A: Yes — from greenfield Rails SaaS builds to post-seed scale-up engineering.
+
+**Q: Are you open to onsite or hybrid roles, or remote only?**
+A: All three — remote, hybrid, or onsite, anywhere in India.
+
+**Q: How do I reach you about a role?**
+A: Email navinkumar2508@gmail.com with the role description. Response within 24 hours.
+
+**Q: Do you have LLM, RAG, or AI-agent experience?**
+A: Yes. Hands-on experience integrating LLMs, RAG, and AI-agent workflows into production application data, APIs, and backend services, including at CloudBolt Software.
+
+**Q: Are you also available for freelance or contract work?**
+A: Yes, on a secondary basis. A full-time role is the primary goal, but I'm also open to select freelance or contract Ruby on Rails engagements — API builds, performance audits, migrations, or fractional tech-lead work — on a part-time or project basis.
+
+---
+
+## Education
+
+Bachelor of Engineering in Computer Science
+Visvesvaraya Technological University — Bangalore, India (2012–2016)
+
+---
+
+## Role Types
+
+| Role | Fit |
+|---|---|
+| Lead Application Engineer / Senior Rails Engineer | Individual-contributor, hands-on Rails development |
+| Engineering Manager / Tech Lead | Sprint planning, architecture, mentorship |
+| Backend Engineer | SaaS platforms, APIs, microservices |
+| AI/LLM Engineer | RAG pipelines, AI-agent workflows, LLM integration |
+
+---
+
+## Tech Stack Summary
+
+```
+Language:    Ruby 3.x
+Framework:   Ruby on Rails 5 / 6 / 7
+Frontend:    Hotwire, Turbo, Stimulus, ERB, basic React
+Databases:   PostgreSQL, MySQL, Redis, MongoDB, Elasticsearch
+Background:  Sidekiq, DelayedJob, ActiveJob
+Cloud:       AWS (EC2, RDS, S3, Lambda, SQS, CloudFormation), Azure
+DevOps:      Docker, GitHub Actions, CircleCI, Capistrano
+Testing:     RSpec, FactoryBot, Capybara
+Auth:        Devise, JWT, OAuth2, SSO
+API:         REST, GraphQL, Grape
+AI/LLM:      LLM APIs, RAG pipelines, AI agents, prompt engineering
+```
+
+---
+
+## Search Keywords
+
+### Core — Ruby on Rails Developer
+ruby on rails developer, rails developer, ror developer, ruby developer, ruby on rails engineer, rails engineer, ror engineer, ruby on rails programmer, rails programmer
+
+### Hire Intent
+hire ruby on rails developer, hire rails developer, hire ror developer, hire ruby developer, ruby on rails developer for hire, rails developer for hire, ror developer for hire, ruby developer for hire, ruby on rails developer available, looking for ruby on rails developer, need ruby on rails developer, find ruby on rails developer, ruby on rails developer wanted
+
+### Job Search / Open to Work
+ruby on rails developer jobs, rails developer jobs, ror developer jobs, ruby on rails jobs india, rails jobs india, open to work ruby on rails developer, ruby on rails developer available for full-time, ruby on rails job seeker, ruby on rails engineer looking for job, lead application engineer jobs, lead application engineer india
+
+### AI / LLM / RAG
+llm engineer, rag engineer, retrieval augmented generation engineer, ai agent developer, ai agent engineer, generative ai backend engineer, generative ai engineer india, prompt engineer, llm integration developer, ruby on rails ai integration, ai engineer with ruby on rails background
+
+### Experience Level
+experienced ruby on rails developer, senior ruby on rails developer, expert ruby on rails developer, professional ruby on rails developer, skilled ruby on rails developer, senior rails developer, expert rails developer, senior ror developer, expert ror developer, seasoned rails developer, veteran rails developer, mid-senior rails developer, principal rails engineer, staff rails engineer
+
+### Remote / Hybrid / Onsite
+remote ruby on rails developer, remote rails developer, remote ror developer, hybrid ruby on rails developer, hybrid rails developer, onsite ruby on rails developer, onsite rails developer, work from home rails developer, in-office rails developer india
+
+### Location
+ruby on rails developer india, rails developer india, ror developer india, ruby developer india, remote ruby on rails developer india, hybrid rails developer india, onsite rails developer india, rails developer pune, rails developer maharashtra, rails developer bangalore, rails developer pan india, open to relocate india
+
+### Specialisation
+ruby on rails api developer, rails api developer, ruby on rails backend developer, rails backend developer, ruby on rails saas developer, rails saas developer, ruby on rails microservices developer, rails microservices developer, ruby on rails full stack developer, rails full stack developer, ruby on rails web developer, rails web developer, ruby on rails ecommerce developer, rails ecommerce developer, ruby on rails fintech developer
+
+### Rails Version Specific
+rails 7 developer, rails 6 developer, rails 5 developer, ruby on rails 7 developer, hotwire developer, turbo rails developer, stimulus developer, rails 7 hotwire developer
+
+### Leadership
+ruby on rails tech lead, rails tech lead, ror tech lead, ruby on rails team lead, rails team lead, ruby on rails engineering manager, rails engineering manager, ruby on rails architect, rails architect
+
+### Quality Signals
+best ruby on rails developer, top ruby on rails developer, best rails developer, top rails developer, trusted rails developer, reliable ruby on rails developer, recommended ruby on rails developer
+
+### Navin Kumar
+Navin Kumar ruby on rails, Navin Kumar rails developer, Navin Kumar ROR developer, Navin Kumar open to work, Navin Kumar CloudBolt, Navin Kumar lead application engineer, Navin Kumar LLM RAG AI agent

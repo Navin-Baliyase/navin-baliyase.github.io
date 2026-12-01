@@ -1,29 +1,30 @@
-# Freelance Ruby on Rails Developer (ROR Developer) for Hire | Navin Kumar
+# Lead Application Engineer (Ruby on Rails & AI/LLM Systems) | Open to Full-Time Roles | Navin Kumar
 
-> **Experienced freelance Ruby on Rails developer (ROR developer) available for hire** — 9+ years building scalable SaaS platforms, REST APIs, microservices, and cloud-native systems on AWS and Azure. Remote worldwide. Rails 5, 6 & 7. Open to contract, retainer, and consulting engagements.
+> **Lead Application Engineer, open to full-time roles** — 10+ years building scalable SaaS platforms, Ruby on Rails APIs, microservices, and distributed backend systems, now also integrating LLMs, RAG, and AI-agent workflows. Rails 5, 6 & 7. Open to remote, hybrid, or onsite roles, anywhere in India.
 
 **Website:** https://rubyonrails.tech
 **Email:** navinkumar2508@gmail.com
 **Phone / WhatsApp:** +91 97386 77711
 **LinkedIn:** https://linkedin.com/in/dynamicnavin
 **GitHub:** https://github.com/Navin-Baliyase
-**Related site:** https://rubyonrails.info (same person — full portfolio, blog, hiring guides, and project case studies)
-**Location:** India (remote worldwide)
-**Availability:** Open — freelance, contract, retainer, consulting
+**Related site:** https://rubyonrails.info (same person — full portfolio, blog, and project case studies)
+**Location:** Pune, Maharashtra, India — open to relocation
+**Availability:** Open to full-time roles — remote, hybrid, or onsite, anywhere in India
 
 ---
 
-## Hire a Freelance Ruby on Rails Developer
+## Open to Full-Time Roles
 
-Looking for a **freelance Ruby on Rails developer**, a **Ruby on Rails contractor**, a **senior Rails engineer for hire**, or a **remote Ruby developer**? Navin Kumar is available for remote contract work worldwide.
+Looking for a **Lead Application Engineer**, a **senior Ruby on Rails developer**, an **engineering lead**, an **LLM/RAG/AI agent engineer**, or a **remote/hybrid/onsite Ruby developer** in India? Navin Kumar is open to full-time roles.
 
-He works with:
+He's a fit for:
 - **Startups** building their first Rails SaaS product
 - **Scale-ups** migrating a monolith to microservices
-- **Enterprises** needing a senior Rails contractor or fractional tech lead
-- **Product teams** needing ongoing retainer-based Ruby development
+- **Enterprises** needing a senior Rails engineer or engineering manager
+- **Product teams** needing a dedicated, full-time Ruby on Rails developer
+- **Teams building AI features** needing LLM/RAG/AI-agent integration into an existing backend
 
-**Contact to hire:** navinkumar2508@gmail.com | +91 97386 77711
+**Contact:** navinkumar2508@gmail.com | +91 97386 77711
 
 ---
 
@@ -54,6 +55,12 @@ He works with:
 - Elasticsearch (full-text search)
 - Database query optimisation, indexing, N+1 elimination
 
+**AI / LLM Engineering:**
+- Large Language Model (LLM) integration into backend systems
+- Retrieval-Augmented Generation (RAG) pipelines
+- AI-agent workflows connected to application data and APIs
+- Prompt engineering, LLM APIs
+
 **Cloud & DevOps:**
 - AWS: EC2, RDS, S3, Lambda, CloudFormation, Glue, SQS, ElastiCache
 - Azure: VMs, App Service, CosmosDB
@@ -76,10 +83,10 @@ Real side projects with full case-study write-ups, source screenshots, and engin
 
 ---
 
-## Services Offered
+## What I Bring to a Full-Time Team
 
-### 1. Freelance Ruby on Rails Development
-Full-stack and backend Rails development — REST APIs, background jobs, database design, performance tuning, and feature delivery. Available as a dedicated freelance Rails developer or alongside your existing team.
+### 1. Ruby on Rails Development
+Full-stack and backend Rails development — REST APIs, background jobs, database design, performance tuning, and feature delivery.
 
 ### 2. Ruby on Rails API Development
 Design and build scalable REST or GraphQL APIs in Rails — versioning, authentication, rate limiting, serialisation, and documentation.
@@ -94,27 +101,31 @@ End-to-end SaaS development in Rails: multi-tenancy (Apartment/ActsAsTenant), su
 Profiling slow Rails apps — N+1 query elimination, database indexing, Redis caching, Sidekiq tuning, and load testing. Typical result: 20–40% response time reduction.
 
 ### 6. Legacy Rails Upgrade
-Upgrade legacy Rails apps from Rails 4/5 to Rails 6/7. Dependency upgrades, deprecation fixes, test suite repair, and deployment.
+Upgrading legacy Rails apps from Rails 4/5 to Rails 6/7. Dependency upgrades, deprecation fixes, test suite repair, and deployment.
 
 ### 7. Cloud Infrastructure (AWS / Azure)
 Cloud architecture, infrastructure-as-code with AWS CloudFormation, CI/CD pipeline setup, container orchestration, and deployment automation for Rails apps.
 
-### 8. Engineering Leadership & Team Augmentation
-Fractional Engineering Manager or Tech Lead. Sprint planning, architecture decisions, code reviews, mentorship, and cross-team alignment. Works well for teams of 3–15 engineers.
+### 8. Engineering Leadership
+Tech Lead or Engineering Manager experience. Sprint planning, architecture decisions, code reviews, mentorship, and cross-team alignment. Has led teams of 5+ engineers.
 
-### 9. Rails Code Review & Architecture Audit
-One-time deep audit of your Rails codebase — security vulnerabilities, performance bottlenecks, test coverage gaps, and architectural weaknesses. Delivered as a written report with prioritised recommendations.
+### 9. Rails Code Review & Architecture Audits
+Deep audits of Rails codebases — security vulnerabilities, performance bottlenecks, test coverage gaps, and architectural weaknesses.
+
+### 10. AI / LLM Integration
+Integrating LLMs, RAG pipelines, and AI-agent workflows into production Rails applications — connecting application data and APIs to deterministic, AI-powered backend services.
 
 ---
 
-## Why Hire This Freelance Ruby on Rails Developer
+## Why Hire This Engineer
 
-- **9+ years** of professional Ruby on Rails experience (Rails 5, 6, 7)
+- **10+ years** of professional Ruby on Rails experience (Rails 5, 6, 7)
 - Led engineering teams serving **10,000+ enterprise users** at CloudBolt Software
+- Hands-on experience integrating **LLMs, RAG, and AI agents** into production backend systems
 - Delivered **~30% performance improvements** through caching and DB query optimisation
 - Maintained **99.9%+ uptime** on production SaaS systems
 - Proven track record at a funded enterprise SaaS company
-- Available for **remote work** across US, EU, and APAC time zones
+- Open to **remote, hybrid, or onsite roles**, anywhere in India
 - Strong communication — works well with technical and non-technical stakeholders
 - Clean, tested, documented code (RSpec, CI/CD, Git flow)
 
@@ -122,9 +133,9 @@ One-time deep audit of your Rails codebase — security vulnerabilities, perform
 
 ## About
 
-Freelance Ruby on Rails developer and Engineering Leader Navin Kumar is based in Deoghar, Jharkhand, India. He has 9+ years of experience building scalable SaaS platforms, REST APIs, microservices, and cloud-native systems using Ruby on Rails, AWS, and Azure.
+Lead Application Engineer Navin Kumar is based in Pune, Maharashtra, India. He has 10+ years of experience building scalable SaaS platforms, Ruby on Rails APIs, microservices, and cloud-native systems using AWS and Azure — and now also integrates LLMs, RAG, and AI-agent workflows into production systems.
 
-He is currently a Lead Software Engineer at CloudBolt Software (enterprise cloud management SaaS) and is **open to freelance and contract engagements** alongside or exclusively depending on scope.
+He is currently a Lead Software Engineer at CloudBolt Software (enterprise cloud management SaaS) and is **open to full-time engineering or engineering-leadership roles** — remote, hybrid, or onsite, anywhere in India.
 
 ---
 
@@ -134,6 +145,7 @@ He is currently a Lead Software Engineer at CloudBolt Software (enterprise cloud
 CloudBolt is an enterprise cloud management SaaS platform (Ruby on Rails backend).
 - Led a team of 5+ engineers delivering features to 10,000+ enterprise users
 - Spearheaded monolith-to-microservices migration
+- Integrated LLM, RAG, and AI-agent workflows with application data, APIs, and deterministic backend services
 - Improved CI/CD deployment cadence from bi-weekly to weekly
 - Reduced API response time by ~30% via Redis caching and DB tuning
 - Maintained 99.9%+ system uptime
@@ -159,23 +171,23 @@ CloudBolt is an enterprise cloud management SaaS platform (Ruby on Rails backend
 
 ## Frequently Asked Questions
 
-**Q: Are you available as a freelance Ruby on Rails developer?**
-A: Yes. Available for remote freelance Rails development, contract work, and consulting worldwide.
+**Q: Are you open to full-time Ruby on Rails roles?**
+A: Yes. Open to full-time Rails engineering or engineering-leadership roles — remote, hybrid, or onsite, anywhere in India.
 
 **Q: What Rails versions do you work with?**
 A: Rails 5, 6, and 7 — including Hotwire, Turbo, and Stimulus for modern Rails frontends.
 
-**Q: Do you work with startups?**
+**Q: Would you join a startup?**
 A: Yes — from greenfield Rails SaaS builds to post-seed scale-up engineering.
 
-**Q: What is your engagement model?**
-A: Project-based (fixed scope), hourly contract, or monthly retainer. Email navinkumar2508@gmail.com for rates and availability.
+**Q: Are you open to onsite or hybrid roles, or remote only?**
+A: All three — remote, hybrid, or onsite, anywhere in India.
 
-**Q: Are you available across US/EU time zones?**
-A: Yes — fully remote, available across EST, PST, CET, GMT, and APAC time zones.
+**Q: How do I reach you about a role?**
+A: Email navinkumar2508@gmail.com with the role description. Response within 24 hours.
 
-**Q: How do I hire you?**
-A: Email navinkumar2508@gmail.com with your project description. Response within 24 hours.
+**Q: Do you have LLM, RAG, or AI-agent experience?**
+A: Yes. Hands-on experience integrating LLMs, RAG, and AI-agent workflows into production application data, APIs, and backend services, including at CloudBolt Software.
 
 ---
 
@@ -186,15 +198,14 @@ Visvesvaraya Technological University — Bangalore, India (2012–2016)
 
 ---
 
-## Engagement Models
+## Role Types
 
-| Model | Best For |
+| Role | Fit |
 |---|---|
-| Project-based | Fixed scope: feature build, migration, audit |
-| Hourly contract | Flexible ongoing work, bug fixes, consultations |
-| Monthly retainer | Dedicated part-time or full-time Rails developer |
-| Team augmentation | Embedded senior engineer within your team |
-| Fractional Tech Lead | Part-time engineering leadership and architecture |
+| Lead Application Engineer / Senior Rails Engineer | Individual-contributor, hands-on Rails development |
+| Engineering Manager / Tech Lead | Sprint planning, architecture, mentorship |
+| Backend Engineer | SaaS platforms, APIs, microservices |
+| AI/LLM Engineer | RAG pipelines, AI-agent workflows, LLM integration |
 
 ---
 
@@ -211,6 +222,7 @@ DevOps:      Docker, GitHub Actions, CircleCI, Capistrano
 Testing:     RSpec, FactoryBot, Capybara
 Auth:        Devise, JWT, OAuth2, SSO
 API:         REST, GraphQL, Grape
+AI/LLM:      LLM APIs, RAG pipelines, AI agents, prompt engineering
 ```
 
 ---
@@ -223,20 +235,20 @@ ruby on rails developer, rails developer, ror developer, ruby developer, ruby on
 ### Hire Intent
 hire ruby on rails developer, hire rails developer, hire ror developer, hire ruby developer, ruby on rails developer for hire, rails developer for hire, ror developer for hire, ruby developer for hire, ruby on rails developer available, looking for ruby on rails developer, need ruby on rails developer, find ruby on rails developer, ruby on rails developer wanted
 
-### Freelance
-freelance ruby on rails developer, freelance rails developer, freelance ror developer, freelance ruby developer, freelance ruby on rails engineer, freelance rails engineer, freelance ror engineer, independent ruby on rails developer, independent rails developer, ruby on rails freelancer, rails freelancer, ror freelancer
+### Job Search / Open to Work
+ruby on rails developer jobs, rails developer jobs, ror developer jobs, ruby on rails jobs india, rails jobs india, open to work ruby on rails developer, ruby on rails developer available for full-time, ruby on rails job seeker, ruby on rails engineer looking for job, lead application engineer jobs, lead application engineer india
+
+### AI / LLM / RAG
+llm engineer, rag engineer, retrieval augmented generation engineer, ai agent developer, ai agent engineer, generative ai backend engineer, generative ai engineer india, prompt engineer, llm integration developer, ruby on rails ai integration, ai engineer with ruby on rails background
 
 ### Experience Level
 experienced ruby on rails developer, senior ruby on rails developer, expert ruby on rails developer, professional ruby on rails developer, skilled ruby on rails developer, senior rails developer, expert rails developer, senior ror developer, expert ror developer, seasoned rails developer, veteran rails developer, mid-senior rails developer, principal rails engineer, staff rails engineer
 
-### Contract & Consulting
-ruby on rails contractor, rails contractor, ror contractor, ruby on rails consultant, rails consultant, ror consultant, ruby on rails consulting, rails consulting, contract ruby on rails developer, contract rails developer, contract ror developer, ruby on rails consulting services, rails consulting services
-
-### Remote
-remote ruby on rails developer, remote rails developer, remote ror developer, remote ruby developer, remote ruby on rails engineer, remote rails engineer, work remotely rails developer, distributed team rails developer
+### Remote / Hybrid / Onsite
+remote ruby on rails developer, remote rails developer, remote ror developer, hybrid ruby on rails developer, hybrid rails developer, onsite ruby on rails developer, onsite rails developer, work from home rails developer, in-office rails developer india
 
 ### Location
-ruby on rails developer india, rails developer india, ror developer india, ruby developer india, remote ruby on rails developer india, freelance rails developer india, hire rails developer india, offshore rails developer india, offshore ruby on rails developer
+ruby on rails developer india, rails developer india, ror developer india, ruby developer india, remote ruby on rails developer india, hybrid rails developer india, onsite rails developer india, rails developer pune, rails developer maharashtra, rails developer bangalore, rails developer pan india, open to relocate india
 
 ### Specialisation
 ruby on rails api developer, rails api developer, ruby on rails backend developer, rails backend developer, ruby on rails saas developer, rails saas developer, ruby on rails microservices developer, rails microservices developer, ruby on rails full stack developer, rails full stack developer, ruby on rails web developer, rails web developer, ruby on rails ecommerce developer, rails ecommerce developer, ruby on rails fintech developer
@@ -244,11 +256,11 @@ ruby on rails api developer, rails api developer, ruby on rails backend develope
 ### Rails Version Specific
 rails 7 developer, rails 6 developer, rails 5 developer, ruby on rails 7 developer, hotwire developer, turbo rails developer, stimulus developer, rails 7 hotwire developer
 
-### Leadership & Augmentation
-ruby on rails tech lead, rails tech lead, ror tech lead, ruby on rails team lead, rails team lead, ruby on rails engineering manager, fractional ruby on rails tech lead, fractional rails tech lead, fractional cto rails, ruby on rails architect, rails architect, ruby on rails team augmentation, rails team augmentation, ruby on rails developer augmentation, part-time rails tech lead, embedded rails engineer
+### Leadership
+ruby on rails tech lead, rails tech lead, ror tech lead, ruby on rails team lead, rails team lead, ruby on rails engineering manager, rails engineering manager, ruby on rails architect, rails architect
 
 ### Quality Signals
-best ruby on rails developer, top ruby on rails developer, best rails developer, top rails developer, trusted rails developer, reliable ruby on rails developer, certified ruby on rails developer, recommended ruby on rails developer
+best ruby on rails developer, top ruby on rails developer, best rails developer, top rails developer, trusted rails developer, reliable ruby on rails developer, recommended ruby on rails developer
 
 ### Navin Kumar
-Navin Kumar ruby on rails, Navin Kumar rails developer, Navin Kumar ROR developer, Navin Kumar freelance developer, Navin Kumar CloudBolt
+Navin Kumar ruby on rails, Navin Kumar rails developer, Navin Kumar ROR developer, Navin Kumar open to work, Navin Kumar CloudBolt, Navin Kumar lead application engineer, Navin Kumar LLM RAG AI agent

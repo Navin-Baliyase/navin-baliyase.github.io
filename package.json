@@ -1,0 +1,23 @@
+{
+  "name": "navin-baliyase.github.io",
+  "version": "1.0.0",
+  "description": "Navin Kumar — Lead Application Engineer. Eleventy-built project showcase (Control Panel design system).",
+  "main": "index.js",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-personal:Navin-Baliyase/navin-baliyase.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-rss": "^3.1.0"
+  }
+}

@@ -1,0 +1,118 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#person",
+      "name": "{{ profile.name }}",
+      "givenName": "{{ profile.givenName }}",
+      "familyName": "{{ profile.familyName }}",
+      "jobTitle": "{{ profile.jobTitle }}",
+      "description": "{{ profile.jobTitle }} with {{ profile.yearsLabel }} years building scalable SaaS platforms, Ruby on Rails APIs, and distributed backend systems — now also integrating LLMs, RAG, and AI-agent workflows. Open to full-time engineering roles — remote, hybrid, or onsite — anywhere in India. Also selectively available for freelance and contract Ruby on Rails engagements.",
+      "url": "{{ site.url }}/",
+      "email": "mailto:{{ profile.email }}",
+      "telephone": "{{ profile.phoneHref }}",
+      "image": "{{ site.url }}/navin-kumar.jpg",
+      "identifier": [
+        { "@type": "PropertyValue", "name": "LinkedIn", "value": "dynamicnavin", "url": "{{ profile.social.linkedin }}" },
+        { "@type": "PropertyValue", "name": "GitHub", "value": "Navin-Baliyase", "url": "{{ profile.social.github }}" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "{{ profile.location.locality }}",
+        "addressRegion": "{{ profile.location.region }}",
+        "addressCountry": "{{ profile.location.country }}"
+      },
+      "sameAs": [
+        "{{ profile.social.linkedin }}",
+        "{{ profile.social.github }}",
+        "{{ profile.siblingSite.url }}"
+      ],
+      "knowsAbout": [
+        "Ruby on Rails", "Ruby", "Rails 7", "Hotwire", "Turbo", "Stimulus",
+        "Microservices Architecture", "Distributed Systems", "Amazon Web Services", "Microsoft Azure",
+        "AWS CloudFormation", "CI/CD Pipeline Automation", "DevOps",
+        "PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch",
+        "Sidekiq", "RSpec", "RESTful API Design", "GraphQL",
+        "Large Language Models (LLMs)", "Retrieval-Augmented Generation (RAG)", "AI Agents", "Prompt Engineering",
+        "SaaS Platform Development", "Engineering Leadership", "System Design"
+      ],
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "{{ profile.jobTitle }}",
+        "description": "Lead Application Engineer and engineering leader, open to full-time roles covering Rails APIs, SaaS platforms, microservices, and LLM/RAG AI integrations.",
+        "occupationLocation": { "@type": "Country", "name": "India" },
+        "skills": "Ruby on Rails, PostgreSQL, Redis, Sidekiq, AWS, Azure, Microservices, REST APIs, GraphQL, CI/CD, LLMs, RAG, AI Agents"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "{{ profile.education.school }}",
+        "address": { "@type": "PostalAddress", "addressLocality": "Bangalore", "addressCountry": "IN" }
+      },
+      "worksFor": { "@type": "Organization", "name": "{{ profile.currentEmployer.name }}", "url": "{{ profile.currentEmployer.url }}" }
+    },
+
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ site.url }}/#page",
+      "name": "{{ site.defaultTitle }}",
+      "description": "{{ site.defaultDescription }}",
+      "url": "{{ site.url }}/",
+      "inLanguage": "en-US",
+      "mainEntity": { "@id": "{{ site.url }}/#person" },
+      "dateCreated": "{{ site.dateCreated }}",
+      "dateModified": "{{ site.buildTime | dateToISO }}",
+      "breadcrumb": { "@id": "{{ site.url }}/#breadcrumb" }
+    },
+
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ site.url }}/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "About", "item": "{{ site.url }}/#about" },
+        { "@type": "ListItem", "position": 3, "name": "Experience", "item": "{{ site.url }}/#experience" },
+        { "@type": "ListItem", "position": 4, "name": "Projects", "item": "{{ site.url }}/#projects" },
+        { "@type": "ListItem", "position": 5, "name": "Open to Work", "item": "{{ site.url }}/#hire" },
+        { "@type": "ListItem", "position": 6, "name": "Contact", "item": "{{ site.url }}/#contact" }
+      ]
+    },
+
+    {
+      "@type": "FAQPage",
+      "@id": "{{ site.url }}/#faq",
+      "mainEntity": [
+        {% for item in profile.faq %}
+        {
+          "@type": "Question",
+          "name": {{ item.q | dump | safe }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    },
+
+    {
+      "@type": "ItemList",
+      "@id": "{{ site.url }}/#workhistory",
+      "name": "{{ profile.name }} — Ruby on Rails Work History",
+      "itemListElement": [
+        {% for job in profile.experience %}
+        {
+          "@type": "ListItem", "position": {{ loop.index }},
+          "item": {
+            "@type": "WorkExperience",
+            "name": "{{ job.title }} — {{ job.company }}",
+            "description": {{ (job.bullets | join(". ")) | dump | safe }},
+            "startDate": "{{ job.start }}"{% if job.end %},
+            "endDate": "{{ job.end }}"{% endif %},
+            "worksFor": { "@type": "Organization", "name": "{{ job.company }}"{% if job.companyUrl %}, "url": "{{ job.companyUrl }}"{% endif %} }
+          }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>

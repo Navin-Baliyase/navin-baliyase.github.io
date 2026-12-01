@@ -1,0 +1,32 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "{{ articleType or 'Article' }}",
+      "@id": "{{ site.url }}{{ page.url }}#article",
+      "headline": {{ title | dump | safe }},
+      "description": {{ description | dump | safe }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "datePublished": "{{ date | dateToISO }}",
+      "dateModified": "{{ (updatedDate or date) | dateToISO }}",
+      "inLanguage": "en",
+      "author": { "@type": "Person", "@id": "{{ site.url }}/#person", "name": "{{ profile.name }}", "url": "{{ site.url }}/" },
+      "publisher": { "@type": "Person", "@id": "{{ site.url }}/#person", "name": "{{ profile.name }}", "url": "{{ site.url }}/", "image": "{{ site.url }}/navin-kumar.jpg" },
+      "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+      "image": "{{ site.url }}{{ image or site.ogImage }}"
+      {%- if about %},
+      "about": { "@type": "Organization", "name": "{{ about.name }}"{% if about.url %}, "url": "{{ about.url }}"{% endif %} }
+      {%- endif %}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "{{ sectionName }}", "item": "{{ site.url }}{{ sectionUrl }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ title | dump | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }
+  ]
+}
+</script>

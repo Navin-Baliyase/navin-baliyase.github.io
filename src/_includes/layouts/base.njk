@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  {% include "partials/seo-head.njk" %}
+  {% if jsonLd == "article" %}
+    {% include "partials/json-ld-article.njk" %}
+  {% elif jsonLd != "none" %}
+    {% include "partials/json-ld.njk" %}
+  {% endif %}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/assets/css/control-panel.css"/>
+</head>
+<body class="{{ bodyClass or '' }}">
+
+  <div class="cursor" id="cur" aria-hidden="true"></div>
+  <div class="cursor-ring" id="ring" aria-hidden="true"></div>
+
+  {% include "partials/nav.njk" %}
+
+  <main id="main-content">
+    {{ content | safe }}
+  </main>
+
+  {% include "partials/footer.njk" %}
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

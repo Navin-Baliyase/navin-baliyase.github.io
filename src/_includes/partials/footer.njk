@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span>© <time datetime="{{ site.year }}">{{ site.year }}</time> {{ profile.name }} — {{ profile.jobTitle }}</span>
+    <nav aria-label="Footer links">
+      <a href="{{ profile.social.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a> ·
+      <a href="{{ profile.social.github }}" target="_blank" rel="noopener me">GitHub</a> ·
+      <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener me">{{ profile.siblingSite.label }} ↗</a> ·
+      <a href="/sitemap.xml">Sitemap</a>
+    </nav>
+    <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>Open to Full-Time Roles</span>
+  </div>
+</footer>

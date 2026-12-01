@@ -1,0 +1,36 @@
+---
+layout: layouts/base.njk
+jsonLd: article
+articleType: Article
+sectionName: Projects
+sectionUrl: /#projects
+ogType: article
+image: /og-image.png
+---
+<section class="file-strip">
+  <div class="file-strip__inner">
+    <div>
+      <p class="file-breadcrumb"><a href="/">Home</a> / <a href="/#projects">Projects</a> / {{ title }}</p>
+      <span class="status-badge {{ statusType }}"><span class="dot"></span>{{ status }}</span>
+      <h1 class="file-title">{{ title }}</h1>
+    </div>
+    <div class="file-meta">
+      <div class="file-meta__item"><span class="annotation">Stack</span><strong>{{ stack }}</strong></div>
+      {% if liveUrl %}<div class="file-meta__item"><span class="annotation">Live</span><strong><a href="{{ liveUrl }}" target="_blank" rel="noopener" style="color:var(--cyan-l);">{{ liveUrl | replace("https://", "") }} ↗</a></strong></div>{% endif %}
+    </div>
+  </div>
+</section>
+
+<article class="prose">
+  <p class="dek">{{ dek }}</p>
+
+  {{ content | safe }}
+
+  <div class="author-bio-card">
+    <img src="/navin-kumar.jpg" alt="{{ profile.name }}" width="52" height="52" loading="lazy">
+    <div>
+      <p class="author-name">{{ profile.name }}</p>
+      <p class="author-desc">{{ profile.jobTitle }} with {{ profile.yearsLabel }} years shipping SaaS platforms, Ruby on Rails APIs, microservices, and LLM/RAG AI integrations on AWS. Currently {{ profile.experience[0].title }} at {{ profile.currentEmployer.name }}, open to full-time roles. <a href="/#contact">Get in touch</a> or see the <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener">full portfolio &amp; blog</a>.</p>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,47 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<div class="status-ticker" aria-hidden="true">
+  <div class="status-ticker__track">
+    <span class="status-ticker__item"><span class="dot"></span>All systems operational</span>
+    <span class="status-ticker__item">Open to full-time roles — remote / hybrid / onsite</span>
+    <span class="status-ticker__item">Based in Pune, Maharashtra, India</span>
+    <span class="status-ticker__item">{{ profile.yearsLabel }} years in production Rails</span>
+    <span class="status-ticker__item"><span class="dot"></span>All systems operational</span>
+    <span class="status-ticker__item">Open to full-time roles — remote / hybrid / onsite</span>
+    <span class="status-ticker__item">Based in Pune, Maharashtra, India</span>
+    <span class="status-ticker__item">{{ profile.yearsLabel }} years in production Rails</span>
+  </div>
+</div>
+
+<div class="site-nav" role="navigation" aria-label="Primary navigation">
+  <div class="site-nav__inner">
+    <a class="logo" href="/" aria-label="{{ profile.name }} — {{ profile.jobTitle }}">
+      <span class="logo__prompt">navin@kumar:~$</span>
+      <span class="logo__mark">whoami<em>.</em></span>
+      <span class="logo__cursor" aria-hidden="true"></span>
+    </a>
+    <ul class="nav-list" id="navList" role="list">
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#experience">Experience</a></li>
+      <li><a href="/#skills">Skills</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#hire">Open to Work</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener me" class="nav-ext">{{ profile.siblingSite.label }} ↗</a></li>
+    </ul>
+    <a href="mailto:{{ profile.email }}" class="nav-cta" aria-label="Email {{ profile.name }}">Hire Me →</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="/#about" onclick="closeDrawer()">About</a>
+  <a href="/#experience" onclick="closeDrawer()">Experience</a>
+  <a href="/#skills" onclick="closeDrawer()">Skills</a>
+  <a href="/#projects" onclick="closeDrawer()">Projects</a>
+  <a href="/#hire" onclick="closeDrawer()">Open to Work</a>
+  <a href="/#faq" onclick="closeDrawer()">FAQ</a>
+  <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener me" class="drawer__ext">{{ profile.siblingSite.label }} ↗</a>
+</nav>

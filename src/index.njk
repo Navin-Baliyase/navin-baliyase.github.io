@@ -1,0 +1,287 @@
+---
+layout: layouts/base.njk
+title: null
+description: null
+ogType: profile
+---
+{# ═══ HERO ═══ #}
+<section id="hero" aria-label="Introduction">
+  <div class="hero-left">
+    <p class="hero-eyebrow"><span class="dot"></span>ONLINE · OPEN TO WORK</p>
+    <h1>
+      Navin Kumar<br>
+      <span class="stroke">// </span><span class="accent">{{ profile.jobTitle }}</span>
+    </h1>
+    <p class="hero-role">{{ profile.tagline }}</p>
+    <p class="hero-desc">
+      {{ profile.yearsLabel }} years building scalable SaaS platforms, Ruby on Rails APIs, and
+      microservices on AWS and Azure — now also integrating LLMs, RAG, and AI-agent workflows.
+      Open to full-time engineering roles — remote, hybrid, or onsite — anywhere in India.
+    </p>
+    <div class="ctas">
+      <a href="#contact" class="btn-solid">
+        Hire Me
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+      <a href="#projects" class="btn-outline">View Projects</a>
+    </div>
+  </div>
+
+  <aside class="hero-right" aria-label="Key statistics">
+    <div class="stat-grid">
+      <div class="stat-tile"><p class="stat-tile__label">Years in Rails<span class="dot"></span></p><p class="stat-tile__value">{{ profile.yearsLabel }}</p></div>
+      <div class="stat-tile"><p class="stat-tile__label">Users served<span class="dot"></span></p><p class="stat-tile__value">{{ profile.stats.usersServed }}</p></div>
+      <div class="stat-tile"><p class="stat-tile__label">System uptime<span class="dot"></span></p><p class="stat-tile__value">{{ profile.stats.uptime }}</p></div>
+      <div class="stat-tile"><p class="stat-tile__label">Response cut<span class="dot"></span></p><p class="stat-tile__value">~30%</p></div>
+    </div>
+    <div class="log-box">
+      <p class="log-box__line">$ status --check</p>
+      <p class="log-box__line">[<span class="ok">OK</span>] rails_version &nbsp;→ 5 / 6 / 7</p>
+      <p class="log-box__line">[<span class="ok">OK</span>] availability &nbsp;&nbsp;→ <span class="path">open_to_full_time</span></p>
+      <p class="log-box__line">[<span class="ok">OK</span>] location &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ <span class="path">pune, india (remote/hybrid/onsite)</span></p>
+    </div>
+  </aside>
+</section>
+
+{# ═══ ABOUT ═══ #}
+<section id="about" aria-labelledby="about-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">01 — Who I Am</span><h2 id="about-h2">About <em>Me</em></h2></div>
+      <span class="sec-count" aria-hidden="true">01</span>
+    </div>
+    <div class="about-layout">
+      <div class="about-body">
+        <div class="available-badge">✦ Open to full-time roles — Remote · Hybrid · Onsite (India)</div>
+        <p>I'm a <strong>{{ profile.jobTitle }}</strong> and experienced <strong>Ruby on Rails</strong>
+        expert with {{ profile.yearsLabel }} years of professional experience across Rails 5, 6, and 7 —
+        building production SaaS platforms, REST APIs, and microservices for SaaS startups and
+        enterprises alike.</p>
+        <p>My stack: <strong>Ruby on Rails, PostgreSQL, Redis, Sidekiq, RSpec, AWS (EC2, RDS, S3,
+        Lambda, CloudFormation), Azure, Docker, and CI/CD pipelines</strong>. I write clean, tested,
+        well-documented code that scales.</p>
+        <p>I've led <strong>monolith-to-microservices migrations</strong>, maintained {{ profile.stats.uptime }}+
+        uptime on enterprise SaaS, cut response times by ~30%, and managed full delivery cycles from
+        architecture through deployment. More recently, I've been integrating <strong>LLMs, RAG, and
+        AI-agent workflows</strong> into production backend systems.</p>
+        <p>I'm currently <strong>open to full-time roles</strong> — remote, hybrid, or onsite, anywhere
+        in India. Greenfield Rails builds, legacy Rails upgrades, API integrations, AI/LLM integration
+        work, and engineering-lead roles are all a fit. I'm also selectively open to <strong>freelance
+        or contract engagements</strong> on a part-time or project basis.</p>
+      </div>
+      <aside class="about-aside" aria-label="Contact details">
+        <div class="about-photo-wrap">
+          <img class="about-photo" src="/navin-kumar.jpg" width="128" height="128" alt="{{ profile.name }}, {{ profile.jobTitle }}" loading="lazy">
+          <svg class="about-badge-svg" viewBox="0 0 190 190" aria-hidden="true">
+            <circle cx="95" cy="95" r="68" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
+            <path id="openToWorkArc" d="M30.3,140.3 A79,79 0 0 0 159.7,140.3" fill="none" stroke="var(--cyan)" stroke-width="24" stroke-linecap="round"/>
+            <text><textPath href="#openToWorkArc" startOffset="50%" text-anchor="middle">✦ OPEN TO WORK ✦</textPath></text>
+          </svg>
+        </div>
+        <address>
+          <div class="info-row"><p class="info-key">Available for</p><p class="info-val">{{ profile.availability }}</p></div>
+          <div class="info-row"><p class="info-key">Location</p><p class="info-val">{{ profile.location.display }}{% if profile.openToRelocate %} · Open to relocation{% endif %}</p></div>
+          <div class="info-row"><p class="info-key">Email</p><p class="info-val"><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p></div>
+          <div class="info-row"><p class="info-key">Phone</p><p class="info-val"><a href="tel:{{ profile.phoneHref }}">{{ profile.phone }}</a></p></div>
+          <div class="info-row"><p class="info-key">LinkedIn</p><p class="info-val"><a href="{{ profile.social.linkedin }}" target="_blank" rel="noopener me">{{ profile.social.linkedinHandle }}</a></p></div>
+          <div class="info-row"><p class="info-key">GitHub</p><p class="info-val"><a href="{{ profile.social.github }}" target="_blank" rel="noopener me">{{ profile.social.githubHandle }}</a></p></div>
+        </address>
+      </aside>
+    </div>
+  </div>
+</section>
+
+{# ═══ EXPERIENCE ═══ #}
+<section id="experience" aria-labelledby="exp-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">02 — Career</span><h2 id="exp-h2">Ruby on Rails <em>Work History</em></h2></div>
+      <span class="sec-count" aria-hidden="true">02</span>
+    </div>
+    <ol aria-label="Ruby on Rails work history" style="list-style:none;">
+      {% for job in profile.experience %}
+      <li class="exp-item will-animate">
+        <div class="exp-left">
+          <p class="exp-co">{{ job.company }}</p>
+          <p class="exp-dt">{{ job.start | monthYear }} — {{ job.end | monthYear }}</p>
+          <span class="exp-badge">{{ job.badge }}</span>
+        </div>
+        <div class="exp-right">
+          <h3 class="exp-title">{{ job.title }}</h3>
+          <ul class="exp-bullets">{% for bullet in job.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+{# ═══ SKILLS ═══ #}
+<section id="skills" aria-labelledby="skills-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">03 — Expertise</span><h2 id="skills-h2">Technical <em>Skills</em></h2></div>
+      <span class="sec-count" aria-hidden="true">03</span>
+    </div>
+    <div class="skills-layout">
+      {% for group in profile.skills %}
+      <div class="sk-group will-animate">
+        <p class="sk-num" aria-hidden="true">0{{ loop.index }}</p>
+        <h3 class="sk-name">{{ group.name }}</h3>
+        <ul class="sk-tags">{% for tag in group.tags %}<li class="sk-tag">{{ tag }}</li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        {% for i in range(0, 2) %}
+        <span class="marquee-item">Open to Full-Time Roles</span>
+        <span class="marquee-item">Rails 7 &amp; Hotwire</span>
+        <span class="marquee-item">Engineering Lead</span>
+        <span class="marquee-item">Remote · Hybrid · Onsite</span>
+        <span class="marquee-item">AWS &amp; Azure</span>
+        <span class="marquee-item">LLM &amp; RAG Engineering</span>
+        <span class="marquee-item">Microservices Migration</span>
+        <span class="marquee-item">SaaS Platforms</span>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ═══ PROJECTS ═══ #}
+<section id="projects" aria-labelledby="projects-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">04 — Side Projects</span><h2 id="projects-h2">Recent <em>Builds</em></h2></div>
+      <span class="sec-count" aria-hidden="true">04</span>
+    </div>
+    <p class="proj-intro">Six projects I've built outside client work — a live multi-tenant SaaS, a RAG-powered database assistant, an embeddings-based job matcher, and more. Source for most lives in private repos; each card below links to a full write-up with real screenshots and engineering notes. For client and employer work instead, see the <a href="{{ profile.siblingSite.url }}work/" target="_blank" rel="noopener">case studies on rubyonrails.info</a>.</p>
+
+    <div class="proj-grid">
+      {% for item in collections.work %}
+      <a class="proj-card will-animate" href="{{ item.url }}">
+        <div class="proj-thumb">
+          <img src="{{ item.data.thumb }}" alt="{{ item.data.title }}" loading="lazy">
+        </div>
+        <div class="proj-body">
+          <span class="proj-status {{ item.data.statusType }}"><span class="dot"></span>{{ item.data.status }}</span>
+          <h3 class="proj-title">{{ item.data.title }}</h3>
+          <p class="proj-desc">{{ item.data.dek }}</p>
+          <ul class="proj-tags">{% for part in item.data.stack.split(" · ") %}<li>{{ part }}</li>{% endfor %}</ul>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ═══ OPEN TO WORK ═══ #}
+<section id="hire" aria-labelledby="hire-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">05 — Open to Work</span><h2 id="hire-h2">What I <em>Bring</em></h2></div>
+      <span class="sec-count" aria-hidden="true">05</span>
+    </div>
+    <div class="about-body" style="margin-bottom: clamp(32px,5vw,48px); max-width: 760px;">
+      <p>I'm a <strong>{{ profile.jobTitle }}</strong>, open to full-time roles — remote, hybrid, or
+      onsite, anywhere in India. Whether a team needs a senior Rails engineer, a tech lead to help
+      scale, or an architect to modernise a legacy platform — I'd love to talk.</p>
+    </div>
+    <div class="skills-layout">
+      <div class="sk-group will-animate"><p class="sk-num">01</p><h3 class="sk-name">Ruby on Rails Development</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">Full-stack and backend Rails development — REST APIs, background jobs, database design, and feature delivery.</p><ul class="sk-tags"><li class="sk-tag">REST APIs</li><li class="sk-tag">Sidekiq</li><li class="sk-tag">RSpec</li><li class="sk-tag">Rails 5/6/7</li></ul></div>
+      <div class="sk-group will-animate"><p class="sk-num">02</p><h3 class="sk-name">Microservices &amp; Architecture</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">Monolith-to-microservices migration strategy and execution, service decomposition, and data consistency patterns.</p><ul class="sk-tags"><li class="sk-tag">Monolith Migration</li><li class="sk-tag">Service Design</li><li class="sk-tag">Event-Driven</li></ul></div>
+      <div class="sk-group will-animate"><p class="sk-num">03</p><h3 class="sk-name">Cloud &amp; DevOps</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">Cloud architecture, infrastructure-as-code, and CI/CD pipeline setup for Rails applications.</p><ul class="sk-tags"><li class="sk-tag">AWS</li><li class="sk-tag">Azure</li><li class="sk-tag">CloudFormation</li><li class="sk-tag">CI/CD</li></ul></div>
+      <div class="sk-group will-animate"><p class="sk-num">04</p><h3 class="sk-name">Team Leadership</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">Tech Lead or Engineering Manager — sprint planning, architecture, code review, and mentorship.</p><ul class="sk-tags"><li class="sk-tag">Tech Lead</li><li class="sk-tag">Code Review</li><li class="sk-tag">Mentorship</li></ul></div>
+      <div class="sk-group will-animate"><p class="sk-num">05</p><h3 class="sk-name">Performance Optimisation</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">Profiling slow Rails apps — N+1 elimination, DB query tuning, caching, and load testing.</p><ul class="sk-tags"><li class="sk-tag">DB Query Tuning</li><li class="sk-tag">Caching</li><li class="sk-tag">Load Testing</li></ul></div>
+      <div class="sk-group will-animate"><p class="sk-num">06</p><h3 class="sk-name">SaaS Platform Development</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">End-to-end SaaS builds — multi-tenancy, subscription billing, RBAC, and third-party integrations.</p><ul class="sk-tags"><li class="sk-tag">Multi-tenancy</li><li class="sk-tag">Billing</li><li class="sk-tag">RBAC</li></ul></div>
+      <div class="sk-group will-animate"><p class="sk-num">07</p><h3 class="sk-name">AI &amp; LLM Integration</h3><p style="color:var(--mid);font-size:13px;margin-bottom:16px;">Integrating LLMs, RAG pipelines, and AI agents into production Rails applications.</p><ul class="sk-tags"><li class="sk-tag">LLMs</li><li class="sk-tag">RAG</li><li class="sk-tag">AI Agents</li></ul></div>
+    </div>
+    <div class="hire-footer">
+      <p>$ echo "Open to full-time roles" · remote, hybrid, or onsite · anywhere in India</p>
+      <a href="mailto:{{ profile.email }}" class="btn-solid">Get in Touch<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+{# ═══ FAQ ═══ #}
+<section id="faq" aria-labelledby="faq-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">06 — Common Questions</span><h2 id="faq-h2">Frequently <em>Asked</em></h2></div>
+      <span class="sec-count" aria-hidden="true">06</span>
+    </div>
+    <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
+      {% for item in profile.faq %}
+      <div class="faq-item will-animate" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <p class="faq-q" itemprop="name" tabindex="0">{{ item.q }}</p>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">{{ item.a }}</p></div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ═══ EDUCATION ═══ #}
+<section id="education" aria-labelledby="edu-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">07 — Background</span><h2 id="edu-h2">Edu<em>cation</em></h2></div>
+      <span class="sec-count" aria-hidden="true">07</span>
+    </div>
+    <div class="edu-layout">
+      <div class="edu-big"><p>A <strong>Computer Science</strong> foundation from one of India's leading technical universities — the base for {{ profile.yearsLabel }} years of Rails engineering and the systems thinking senior teams hire for.</p></div>
+      <div class="edu-card">
+        <div class="edu-icon">// record 2012–2016</div>
+        <h3 class="edu-degree">{{ profile.education.degree }}</h3>
+        <p class="edu-school">{{ profile.education.school }}</p>
+        <p class="edu-period">{{ profile.education.period }} · {{ profile.education.location }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ═══ CONTACT ═══ #}
+<section id="contact" aria-labelledby="contact-h2">
+  <div class="sec-wrap">
+    <div class="sec-header">
+      <div><span class="sec-label">08 — Hire Me</span><h2 id="contact-h2">Let's <em>Work Together</em></h2></div>
+      <span class="sec-count" aria-hidden="true">08</span>
+    </div>
+    <div class="contact-layout">
+      <div>
+        <p class="contact-desc">Hiring a <strong>{{ profile.jobTitle }}</strong> or senior Ruby on Rails
+        developer for a full-time role? I'm open to remote, hybrid, or onsite opportunities — anywhere
+        in India. Let's talk.</p>
+        <a href="mailto:{{ profile.email }}" class="btn-solid">Start a Conversation →</a>
+      </div>
+      <address aria-label="Contact links">
+        <a href="mailto:{{ profile.email }}" class="c-link">
+          <div class="c-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M1 5l7 5 7-5" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="c-meta"><p class="c-key">Email</p><p class="c-label">{{ profile.email }}</p></div>
+          <span class="c-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="tel:{{ profile.phoneHref }}" class="c-link">
+          <div class="c-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3 1h3.5l1.5 3.5L6.5 6a9 9 0 003.5 3.5l1.5-1.5L15 9.5V13a2 2 0 01-2 2C5.5 15 1 9.5 1 3a2 2 0 012-2z" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="c-meta"><p class="c-key">Phone</p><p class="c-label">{{ profile.phone }}</p></div>
+          <span class="c-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="{{ profile.social.linkedin }}" target="_blank" rel="noopener me" class="c-link">
+          <div class="c-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4 7v5M4 4.5v.5M7 12V9a2 2 0 014 0v3M7 7v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+          <div class="c-meta"><p class="c-key">LinkedIn</p><p class="c-label">{{ profile.social.linkedinHandle }}</p></div>
+          <span class="c-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="{{ profile.social.github }}" target="_blank" rel="noopener me" class="c-link">
+          <div class="c-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M8 1C4.134 1 1 4.134 1 8c0 3.09 2.003 5.715 4.784 6.641.35.064.48-.152.48-.336v-1.18c-1.946.423-2.357-.94-2.357-.94-.318-.808-.777-1.023-.777-1.023-.635-.434.048-.425.048-.425.703.049 1.073.72 1.073.72.624 1.07 1.638.761 2.037.582.063-.452.244-.762.444-.937-1.554-.177-3.188-.777-3.188-3.457 0-.764.273-1.388.72-1.878-.072-.177-.312-.888.068-1.851 0 0 .587-.188 1.923.717A6.7 6.7 0 018 4.863a6.7 6.7 0 011.752.236c1.335-.905 1.921-.717 1.921-.717.381.963.141 1.674.069 1.851.448.49.72 1.114.72 1.878 0 2.687-1.638 3.278-3.197 3.45.251.217.475.645.475 1.3v1.926c0 .186.128.403.482.334C12.998 13.713 15 11.09 15 8c0-3.866-3.134-7-7-7z" fill="currentColor"/></svg></div>
+          <div class="c-meta"><p class="c-key">GitHub</p><p class="c-label">{{ profile.social.githubHandle }}</p></div>
+          <span class="c-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="{{ profile.siblingSite.url }}" target="_blank" rel="noopener me" class="c-link">
+          <div class="c-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M2 8h12M8 2c1.8 2 2.8 4 2.8 6s-1 4-2.8 6c-1.8-2-2.8-4-2.8-6s1-4 2.8-6z" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="c-meta"><p class="c-key">{{ profile.siblingSite.label }}</p><p class="c-label">rubyonrails.info</p></div>
+          <span class="c-arrow" aria-hidden="true">→</span>
+        </a>
+      </address>
+    </div>
+  </div>
+</section>
