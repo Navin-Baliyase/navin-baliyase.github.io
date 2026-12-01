@@ -28,7 +28,10 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        run: npm ci --omit=optional
+        # Not `npm ci`: it validates optional-dependency platform compatibility
+        # (fsevents, macOS-only) before applying --omit=optional, so it fails
+        # on Linux runners regardless of the omit flag. `npm install` does not.
+        run: npm install --omit=optional
 
       - name: Build site
         run: npm run build
