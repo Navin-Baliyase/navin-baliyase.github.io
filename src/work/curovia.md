@@ -5,10 +5,10 @@ status: "Live in production"
 statusType: live
 stack: "Rails 8.1 · pgvector · Hotwire"
 liveUrl: "https://curovia.life"
-dek: "A multi-tenant clinic management SaaS for Indian healthcare — branded per-organisation portals, role-based staff access, billing, an AI chat assistant with RAG, and a WhatsApp booking flow in English and Hindi."
+dek: "A multi-tenant clinic management SaaS for Indian healthcare — branded per-organisation portals, 2FA-protected staff access, Razorpay + offline QR billing, an Ollama/pgvector RAG chat assistant, and a WhatsApp booking + reminder flow in English and Hindi."
 description: "Multi-tenant clinic management SaaS built with Ruby on Rails — appointments, billing, AI chat, and WhatsApp booking. Live in production."
 date: 2026-08-17
-updatedDate: 2026-08-18
+updatedDate: 2026-12-09
 thumb: /work/img/curovia/thumb.jpg
 about:
   name: "Curovia"
@@ -38,7 +38,7 @@ Captured directly from curovia.life — no login required.
 <p class="shot-cap">Marketing homepage</p>
 
 <div class="frame"><div class="chrome"><span class="frame-dot a"></span><span class="frame-dot b"></span><span class="frame-dot c"></span><span class="frame-url">curovia.life/pricing</span></div><img src="/work/img/curovia/live-pricing.png" alt="Curovia pricing page" loading="lazy"></div>
-<p class="shot-cap">Plan comparison (Free / Pro / Enterprise)</p>
+<p class="shot-cap">One straightforward plan plus an Enterprise tier, 30-day free trial</p>
 
 ## Inside the org portal
 
@@ -64,6 +64,11 @@ Logged in as an org admin of a demo hospital chain on the Enterprise plan. The G
 <p>Patient/doctor search was scoped to the searching staff member's own org memberships — always empty for a super admin, by design. Fixed with a special case for super admins, not a loosened permission model for everyone else.</p>
 </div>
 
+<div class="highlight">
+<h3>A stale env var survived a full embeddings migration</h3>
+<p>The RAG chat assistant's embeddings moved from Jina to a local Ollama model (<code>nomic-embed-text</code>) a while back, but <code>JINA_API_KEY</code> stayed in the setup docs and the stack table — an audit pass found a full-repo grep for <code>jina</code> returns zero hits in <code>app/</code>, <code>lib/</code>, or <code>config/</code>. Harmless (nothing read it), but exactly the kind of drift that makes documentation quietly wrong months after the code moved on.</p>
+</div>
+
 ## Tech stack
 
 | Layer | Detail |
@@ -72,8 +77,8 @@ Logged in as an org admin of a demo hospital chain on the Enterprise plan. The G
 | Database | PostgreSQL (multi-database) + pgvector |
 | Frontend | Hotwire (Turbo + Stimulus), Tailwind CSS v4 |
 | Auth | Devise + TOTP two-factor |
-| AI / LLM | Groq Cloud + Ollama fallback, RAG via pgvector + Jina embeddings |
-| Integrations | WhatsApp (Meta Cloud API), Razorpay, ABHA health ID |
+| AI / LLM | Groq Cloud + Ollama fallback, RAG via pgvector + Ollama (`nomic-embed-text`) embeddings |
+| Integrations | WhatsApp (Meta Cloud API), Razorpay + offline QR payments, ABHA health ID |
 | Deployment | Kamal 2 + Thruster, AWS EC2, Cloudflare |
 
 *Application source is maintained privately — this page is a public technical overview.*

@@ -1,37 +1,50 @@
 ---
-title: "Creator Hub"
-eyebrow: "AI Social Media Management"
-status: "Technical case study"
-statusType: case
-stack: "Rails 7.1 · Sidekiq · JWT"
-dek: "An AI-powered social media management platform — connect YouTube, Instagram, Twitter, LinkedIn, TikTok, and Facebook, then run everything from one dashboard: an AI content studio, a week-ahead Auto Pilot planner, and a growth playbook generator, all sitting on top of an adapter-pattern API."
-description: "An AI-powered social media management platform — a content studio, week-ahead Auto Pilot planning, and a unified adapter-pattern API across six platforms."
+title: "Creolane (formerly Creator Hub)"
+eyebrow: "AI Creator Monetization Platform"
+status: "Live in production"
+statusType: live
+stack: "Rails 7.1 · Solid Queue · Devise"
+liveUrl: "https://creator.curovia.life"
+dek: "An AI-powered platform for content creators — connect YouTube, Instagram, Twitter, LinkedIn, TikTok, and Facebook, generate and schedule content with AI, then monetize with a shoppable storefront, a shareable media kit, and brand-deal tracking, all from one dashboard."
+description: "Creator monetization platform built with Ruby on Rails — AI content studio, affiliate storefront, media kit, brand deals, and a unified adapter-pattern API across six platforms. Live in production."
 date: 2026-08-17
-updatedDate: 2026-08-18
+updatedDate: 2026-12-09
 thumb: /work/img/creator-hub/thumb.jpg
 about:
-  name: "Creator Hub"
+  name: "Creolane"
 ---
+## From scheduler to monetization platform
+
+What started as an AI social media scheduler ("Creator Hub") has grown into **Creolane** — "Connect once. Post everywhere. Get paid." The adapter-pattern integration layer and AI Content Studio are the same engine underneath, but the product now spans the full creator-income loop: plan and publish content, then turn an audience into a shoppable storefront, a pitch-ready media kit, and tracked brand deals.
+
 ## One adapter interface, six platforms
 
-Every platform — YouTube, Instagram, Twitter/X, LinkedIn, TikTok, Facebook — implements the same adapter interface (connect, publish, fetch stats). Everything built on top of it — the dashboard, the Content Studio, Auto Pilot, analytics — never branches on which platform it's talking to.
+Every platform — YouTube, Instagram, Twitter/X, LinkedIn, TikTok, Facebook — implements the same adapter interface (connect, publish, fetch stats). Everything built on top of it — the dashboard, the Content Studio, monetization tools, analytics — never branches on which platform it's talking to.
 
-## Dashboard, Content Studio, analytics
+## The public side
 
-The GIF below clicks through the dashboard (5 connected platforms, 22 published posts), the AI Content Studio's Auto Pilot tab (generates a full week of posts across platforms for review and approval), and the analytics view.
+Captured directly from creator.curovia.life — no login required.
 
-<div class="frame"><div class="chrome"><span class="frame-dot a"></span><span class="frame-dot b"></span><span class="frame-dot c"></span><span class="frame-url">localhost:3000/dashboard</span></div><img src="/work/img/creator-hub/demo.gif" alt="Creator Hub walkthrough — dashboard, content studio, analytics" loading="lazy"></div>
-<p class="shot-cap">Dashboard → Content Studio (Auto Pilot) → analytics</p>
+<div class="frame"><div class="chrome"><span class="frame-dot a"></span><span class="frame-dot b"></span><span class="frame-dot c"></span><span class="frame-url">creator.curovia.life</span></div><img src="/work/img/creator-hub/live-home.png" alt="Creolane marketing homepage" loading="lazy"></div>
+<p class="shot-cap">"Connect once. Post everywhere. Get paid." — free while the product is in build</p>
 
-## Five AI tools, one workspace
+## Dashboard, Content Studio, storefront, analytics
+
+Logged in as a demo creator with 5 platforms connected and real published posts. The GIF below clicks through the dashboard, the Content Studio's AI video tool with a live mobile preview, the affiliate-links storefront, and the best-time-to-post analytics.
+
+<div class="frame"><div class="chrome"><span class="frame-dot a"></span><span class="frame-dot b"></span><span class="frame-dot c"></span><span class="frame-url">creator.curovia.life/dashboard</span></div><img src="/work/img/creator-hub/demo.gif" alt="Creolane walkthrough — dashboard, content studio, affiliate storefront, analytics" loading="lazy"></div>
+<p class="shot-cap">Dashboard → Content Studio → affiliate storefront → analytics</p>
+
+## Beyond scheduling: the monetization layer
 
 | Tool | Detail |
 |---|---|
-| Video Studio | Upload a video/image, AI writes the caption and hashtags, post to any connected platform with a live phone-preview |
-| AI Creator Flow | A guided multi-step content creation flow |
-| Growth Coach | A personalised playbook — 5 tactics, posting cadence, engagement tips — from platform, niche, and follower count |
-| Hashtag Lab | Hashtag research and optimisation |
-| Auto Pilot | Generates a 7-day content calendar, one post per platform per day, for review and one-click approval |
+| Content Studio | Upload a video/image, AI writes the caption and hashtags, post to any connected platform with a live phone-preview |
+| Affiliate Links | A public shoppable storefront (`/u/:handle`) of trackable affiliate links, creator-published and clearly labeled as such |
+| Media Kit | A shareable one-pager for brand pitches — reach, engagement, platform breakdown |
+| Brand Deals | Tracks sponsorship/brand-deal status and deliverables per deal |
+| Workspaces | Multi-user workspaces, so a creator can bring in a manager or editor |
+| Growth Coach / Hashtag Lab | A personalised growth playbook and hashtag research, from platform, niche, and follower count |
 
 ## A real, sanitized API response
 
@@ -65,8 +78,8 @@ GET /api/v1/analytics
 </div>
 
 <div class="highlight">
-<h3>Auto Pilot has to plan a week without publishing it</h3>
-<p>Generating a full week of posts across platforms and letting the user review/edit/reject each one before anything goes live means the AI-generated plan has to exist as real, editable records from the moment it's generated — not a preview string — so approval is just a status flip, not a second generation pass.</p>
+<h3>A storefront's content isn't the platform's claim</h3>
+<p>Affiliate Links and Media Kit pages are public and creator-published — the kind of page a crawler or an AI assistant might read and attribute to Creolane itself. <code>llms.txt</code> and the page copy explicitly flag that <code>/u/:handle</code> content is the creator's own, not a Creolane claim.</p>
 </div>
 
 <div class="highlight">
@@ -80,8 +93,8 @@ GET /api/v1/analytics
 |---|---|
 | Framework | Ruby on Rails 7.1 |
 | Database | PostgreSQL 16 |
-| Cache / jobs | Redis 7, Sidekiq 7 |
-| Auth | Devise + JWT |
-| AI | Content generation for captions, hashtags, growth playbooks, and Auto Pilot's week plan |
+| Cache / jobs | Redis 7, Solid Queue (migrated off Sidekiq) |
+| Auth | Devise + JWT, Google OAuth |
+| AI | Content generation for captions, hashtags, growth playbooks, and the Content Studio's video tool |
 
 *Application source is maintained privately — this page is a public technical overview.*
